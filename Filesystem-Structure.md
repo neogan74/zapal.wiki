@@ -50,6 +50,15 @@ But the layout will be otherwise the same to ensure compatibility of these use c
 
 ### [`/configuration/host_groups`](https://www.zabbix.com/documentation/current/manual/web_interface/frontend_sections/configuration/hostgroups)
 
+#### `/configuration/host_groups/<host group name>`
+
+This is a directory listing all members of a specific host group.
+Number of templates and hosts can be easily obtained using `find -lname '/templates/*'` and `find -lname '/hosts/*'` respectively.
+
+##### `/configuration/host_groups/<host group name>/<template or host name>`
+
+This is a symbolic link either to `/configuration/templates/<template name>` or `/configuration/hosts/<host name>`.
+
 ### [`/configuration/templates`](https://www.zabbix.com/documentation/current/manual/web_interface/frontend_sections/configuration/templates)
 
 ### [`/configuration/hosts`](https://www.zabbix.com/documentation/current/manual/web_interface/frontend_sections/configuration/hosts)
