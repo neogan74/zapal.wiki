@@ -61,7 +61,27 @@ This is a symbolic link either to `/configuration/templates/<template name>` or 
 
 ### [`/configuration/templates`](https://www.zabbix.com/documentation/current/manual/web_interface/frontend_sections/configuration/templates)
 
+#### [`/configuration/templates/items`](https://www.zabbix.com/documentation/current/manual/web_interface/frontend_sections/configuration/templates/items)
+
+#### [`/configuration/templates/triggers`](https://www.zabbix.com/documentation/current/manual/web_interface/frontend_sections/configuration/templates/triggers)
+
+#### [`/configuration/templates/graphs`](https://www.zabbix.com/documentation/current/manual/web_interface/frontend_sections/configuration/templates/graphs)
+
+#### [`/configuration/templates/discovery_rules`](https://www.zabbix.com/documentation/current/manual/web_interface/frontend_sections/configuration/templates/discovery)
+
+#### [`/configuration/templates/web_scenarios`](https://www.zabbix.com/documentation/current/manual/web_interface/frontend_sections/configuration/templates/web)
+
 ### [`/configuration/hosts`](https://www.zabbix.com/documentation/current/manual/web_interface/frontend_sections/configuration/hosts)
+
+#### [`/configuration/hosts/items`](https://www.zabbix.com/documentation/current/manual/web_interface/frontend_sections/configuration/hosts/items)
+
+#### [`/configuration/hosts/triggers`](https://www.zabbix.com/documentation/current/manual/web_interface/frontend_sections/configuration/hosts/triggers)
+
+#### [`/configuration/hosts/graphs`](https://www.zabbix.com/documentation/current/manual/web_interface/frontend_sections/configuration/hosts/graphs)
+
+#### [`/configuration/hosts/discovery_rules`](https://www.zabbix.com/documentation/current/manual/web_interface/frontend_sections/configuration/hosts/discovery)
+
+#### [`/configuration/hosts/web_scenarios`](https://www.zabbix.com/documentation/current/manual/web_interface/frontend_sections/configuration/hosts/web)
 
 ### [`/configuration/maintenance`](https://www.zabbix.com/documentation/current/manual/web_interface/frontend_sections/configuration/maintenance)
 
